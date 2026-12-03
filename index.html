@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1 class="nama">Kalkulator David</h1>
+    <main class="wadah">
+        <section class="kalkulator" aria-label="kalkulator">
+            <div class="layar" aria-live="polite">
+                <div class="ekspresi" id="layar-ekspresi"></div>
+                <div class="angka-utama" id="layar-utama">0</div>
+            </div>
+
+            <div class="tombol-grid" id="tombol-grid">
+                <button class="btn fungsi" data-aksi="clear">C</button>
+                <button class="btn fungsi" data-aksi="hapus" aria-label="Hapus satu digit">⌫</button>
+                <button class="btn fungsi" data-aksi="persen">%</button>
+                <button class="btn operator" data-operator="/">÷</button>
+
+                <button class="btn" data-angka="7">7</button>
+                <button class="btn" data-angka="8">8</button>
+                <button class="btn" data-angka="9">9</button>
+                <button class="btn operator" data-operator="*">x</button>
+
+                <button class="btn" data-angka="4">4</button>
+                <button class="btn" data-angka="5">5</button>
+                <button class="btn" data-angka="6">6</button>
+                <button class="btn operator" data-operator="-">−</button>
+
+                <button class="btn" data-angka="1">1</button>
+                <button class="btn" data-angka="2">2</button>
+                <button class="btn" data-angka="3">3</button>
+                <button class="btn operator" data-operator="+">+</button>
+
+                <button class="btn lebar" data-angka="0">0</button>
+                <button class="btn" data-aksi="desimal">.</button>
+                <button class="btn sama-dengan" data-aksi="hitung">=</button>
+            </div>
+        </section>
+
+        <section class="panel-riwayat" aria-label="Riwayat perhitungan">
+            <div class="riwayat-header">
+                <h2>Riwayat</h2>
+                <button class="btn-kecil" id="btn-hapus-riwayat">Hapus</button>
+            </div>
+            <ul id="daftar-riwayat"></ul>
+        </section>
+    </main>
+
+    <div class="bawah">
+        David rivaldo || Kalkulator web sederhana
+    </div>
+
+    <div class="p">
+        Project web kalkulator sederhana by david <br>
+        LKP Langgas Sinau || Berdikari Mengenal Diri
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
